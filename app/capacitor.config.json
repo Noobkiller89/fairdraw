@@ -1,0 +1,14 @@
+{
+  "appId": "com.luckypick.app",
+  "appName": "FairDraw",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "plugins": {
+    "GoogleAuth": {
+      "scopes": ["profile", "email"]
+    }
+  }
+}

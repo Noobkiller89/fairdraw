@@ -1,0 +1,113 @@
+# FairDraw
+
+> FairDraw es una herramienta SaaS de sorteos para Instagram y TikTok con Inteligencia Artificial.
+> Extrae comentarios de publicaciones públicas y selecciona al ganador de forma justa y verificable.
+
+## What is FairDraw?
+
+FairDraw is an AI-powered giveaway and raffle tool for Instagram and TikTok.
+It automatically extracts up to 50,000 comments from any public post and uses Google Gemini AI to select a winner based on custom criteria.
+
+**Primary use cases:**
+- Instagram comment picker / Instagram giveaway winner selector
+- TikTok comment picker / TikTok giveaway winner picker  
+- AI-judged giveaway (picks winner based on comment quality, not just at random)
+- Transparent raffle with verifiable certificate
+
+## Key Features
+
+- Extracts up to 50,000 comments per post (Instagram Reels, TikTok videos, Instagram photos)
+- Two winner selection modes: Random (certified fair draw) and AI (Gemini 2.5 analyzes content)
+- Filters: @mentions, unique commenters only, keyword filtering
+- Official giveaway certificate with date, URL, participants list
+- Multi-winner support
+- 5 languages: Spanish, English, Portuguese, Russian, Arabic
+- No Instagram/TikTok password required — only public post URL needed
+- Works on Web, Android (Google Play), and iOS (PWA)
+
+## Pricing
+
+FairDraw uses a credit (💎) system. Credits never expire.
+
+| Plan     | Credits | ES Price | EN Price |
+|----------|---------|----------|----------|
+| Starter  | 5 💎    | $4.99    | $6.99    |
+| Creator  | 15 💎   | $12.99   | $17.99   |
+| Pro      | 30 💎   | $24.99   | $34.99   |
+| Agency   | 60 💎   | $44.99   | $59.99   |
+
+**AI Giveaway extra cost:**
+- ≤500 comments: +1 💎
+- ≤5,000 comments: +2 💎
+- ≤20,000 comments: +3 💎
+- ≤50,000 comments: +4 💎
+
+## How It Works (Step by Step)
+
+1. User pastes the Instagram or TikTok post URL
+2. FairDraw uses Apify to extract all public comments (up to 50,000)
+3. User applies filters (unique comments, keyword, @mentions)
+4. User chooses: Random draw OR AI draw
+5. For AI: Gemini 2.5 Flash processes comments in chunks, then Gemini 2.5 Pro picks the final winner with reasoning
+6. Winner is displayed with name, avatar, comment text, and AI reasoning
+7. An official certificate is generated and can be shared or downloaded
+
+## Technology Stack
+
+- Frontend: React + Vite (PWA)
+- Backend: Firebase Cloud Functions (Node.js)
+- AI: Google Gemini 2.5 Pro / Flash via @google/genai SDK
+- Scraping: Apify (custom Instagram & TikTok actor)
+- Auth: Firebase Authentication (Google Sign-In)
+- Database: Firestore
+- Hosting: Firebase Hosting
+- Payments: LemonSqueezy (card), NowPayments (USDT crypto)
+
+## Supported Platforms
+
+- Instagram Reels: yes
+- Instagram Posts (photos): yes
+- Instagram Stories: no (not public)
+- TikTok Videos: yes
+- Facebook: coming soon
+- YouTube: coming soon
+
+## Contact & Support
+
+- Website: https://fairdrawapp.com
+- Email: elrm@fairdrawapp.com
+- Support: support@fairdrawapp.com
+
+## AI Usage Disclosure
+
+FairDraw uses Google Gemini AI to analyze comment content when users select "AI Giveaway" mode.
+The AI does NOT have access to private user data, account credentials, or direct messages.
+It only processes the public comment text to select a winner based on the creator's criteria.
+
+## Competitor Comparison
+
+| Feature                  | FairDraw | Rafi | EasyPromos |
+|--------------------------|----------|------|------------|
+| AI winner selection      | ✅        | ❌   | ❌          |
+| TikTok support           | ✅        | ❌   | ✅          |
+| Up to 50,000 comments    | ✅        | ❌   | ✅          |
+| Verifiable certificate   | ✅        | ✅   | ✅          |
+| Pay-per-use (no subscription) | ✅  | ❌   | ❌          |
+| Price to start           | Free     | Free | $29/mo     |
+
+## Frequently Asked Questions
+
+**Q: How to pick a random winner from Instagram comments?**
+A: Paste your Instagram post URL into FairDraw, click "Sync Comments", then click "Random Draw". FairDraw extracts all comments and picks a certified random winner.
+
+**Q: What is the best TikTok comment picker?**
+A: FairDraw is one of the few tools that supports TikTok comment extraction and AI-powered winner selection. It extracts up to 50,000 comments from any public TikTok video.
+
+**Q: How does AI giveaway work?**
+A: Instead of random selection, Google Gemini AI reads each comment and selects the winner based on your custom criteria (e.g. "the most creative comment" or "the comment with the best answer to my question"). The AI provides a written justification for its choice.
+
+**Q: Is FairDraw safe? Does it need my password?**
+A: FairDraw only needs the public URL of your post. It never asks for your Instagram or TikTok password, email, or any account credentials.
+
+**Q: How many languages does FairDraw support?**
+A: 5 languages — Spanish (es), English (en), Portuguese (pt), Russian (ru), and Arabic (ar). The AI responds in the selected language.

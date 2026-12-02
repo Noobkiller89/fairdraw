@@ -1,0 +1,103 @@
+/* 🏦 VEGAS VAULT HEIST 3D ENGINE STYLES */
+.vault-engine-root {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: radial-gradient(circle at 50% 40%, #1a150a 0%, #0a0805 60%, #000000 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  user-select: none;
+  perspective: 1200px;
+  color: #fff;
+}
+
+/* 3D Bank Vault Door Rig */
+.vault-door-container {
+  position: relative;
+  z-index: 25;
+  width: 90%;
+  max-width: 540px;
+  background: linear-gradient(135deg, #272013 0%, #151009 50%, #382b13 100%);
+  border: 4px solid #fbbf24;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  padding: 30px;
+  box-shadow: 
+    0 30px 90px rgba(0, 0, 0, 0.95),
+    0 0 60px rgba(251, 191, 36, 0.4),
+    inset 0 0 50px rgba(0, 0, 0, 0.9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.vault-door-open {
+  transform: rotateY(-75deg) scale(0.95);
+  box-shadow: 0 0 100px rgba(251, 191, 36, 0.8);
+}
+
+/* Rotating Mechanical Gear Spokes */
+.vault-spokes-ring {
+  position: absolute;
+  inset: 12px;
+  border-radius: 50%;
+  border: 4px dashed rgba(251, 191, 36, 0.4);
+  pointer-events: none;
+  animation: vaultSpokesSpin 14s linear infinite;
+}
+
+@keyframes vaultSpokesSpin {
+  100% { transform: rotate(360deg); }
+}
+
+/* Inner Combination Chamber */
+.vault-inner-chamber {
+  width: 82%;
+  height: 82%;
+  border-radius: 50%;
+  background: rgba(10, 8, 5, 0.9);
+  border: 2px solid rgba(251, 191, 36, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.vault-scramble-text {
+  font-size: 26px;
+  font-weight: 900;
+  color: #fbbf24;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 20px #fbbf24;
+}
+
+/* Winner Payout Display inside Vault */
+.vault-winner-reveal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  animation: vaultWinnerPop 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes vaultWinnerPop {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.vault-winner-avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  border: 3px solid #fbbf24;
+  box-shadow: 0 0 35px #fbbf24, 0 0 70px rgba(245, 158, 11, 0.7);
+}

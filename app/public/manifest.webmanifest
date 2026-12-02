@@ -1,0 +1,29 @@
+{
+  "name": "FairDraw",
+  "short_name": "FairDraw",
+  "description": "Sorteos épicos para Instagram y TikTok con IA",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090b",
+  "theme_color": "#22c55e",
+  "lang": "es",
+  "scope": "/",
+    "icons": [
+    {
+      "src": "/favicon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "/og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide"
+    }
+  ]
+}

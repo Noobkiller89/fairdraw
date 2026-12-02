@@ -1,0 +1,141 @@
+/* 🌌 DOCTOR STRANGE COSMIC PORTAL ENGINE STYLES */
+.cosmic-engine-root {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: radial-gradient(circle at 50% 50%, #0c0817 0%, #030206 60%, #000000 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  user-select: none;
+  color: #fff;
+}
+
+/* Cosmic Nebula Ambient Glows */
+.cosmic-nebula-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.2) 0%, rgba(168, 85, 247, 0.15) 50%, transparent 75%);
+  filter: blur(60px);
+  pointer-events: none;
+  animation: cosmicNebulaPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes cosmicNebulaPulse {
+  0% { transform: scale(0.85) rotate(0deg); }
+  100% { transform: scale(1.15) rotate(45deg); }
+}
+
+/* Eldritch Spark Ring Canvas */
+.cosmic-portal-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Sacred Geometry Mandala Ring */
+.cosmic-mandala-rig {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(251, 191, 36, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 15;
+  animation: cosmicMandalaSpin 20s linear infinite;
+}
+
+.cosmic-mandala-inner {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 2px dashed rgba(249, 115, 22, 0.6);
+  animation: cosmicMandalaReverse 12s linear infinite;
+}
+
+@keyframes cosmicMandalaSpin {
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes cosmicMandalaReverse {
+  100% { transform: rotate(-360deg); }
+}
+
+/* Center Singularity Core / Winner Display */
+.cosmic-portal-core {
+  position: relative;
+  z-index: 25;
+  width: 90%;
+  max-width: 500px;
+  background: rgba(12, 8, 23, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 2px solid rgba(251, 191, 36, 0.5);
+  border-radius: 28px;
+  padding: 32px 24px;
+  box-shadow: 
+    0 0 60px rgba(249, 115, 22, 0.4),
+    0 30px 80px rgba(0, 0, 0, 0.9),
+    inset 0 0 30px rgba(251, 191, 36, 0.2);
+  text-align: center;
+}
+
+/* Header */
+.cosmic-header-title {
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, #fef08a 0%, #fbbf24 50%, #f97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 6px;
+}
+
+.cosmic-subtitle {
+  font-size: 12px;
+  color: #fde047;
+  opacity: 0.85;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+/* Candidate Scramble in Portal */
+.cosmic-scramble-text {
+  font-size: 28px;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 25px #fbbf24, 0 0 50px #f97316;
+  padding: 20px;
+}
+
+/* Winner Reveal */
+.cosmic-winner-reveal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: cosmicWinnerEmerge 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes cosmicWinnerEmerge {
+  0% { transform: scale(0.4) rotate(-8deg); opacity: 0; filter: blur(12px); }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; filter: blur(0); }
+}
+
+.cosmic-winner-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #fde047;
+  box-shadow: 0 0 40px #f97316, 0 0 80px rgba(251, 191, 36, 0.8);
+}

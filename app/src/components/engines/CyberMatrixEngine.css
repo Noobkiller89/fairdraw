@@ -1,0 +1,243 @@
+/* ⚡ CYBER MATRIX QUANTUM ENGINE ULTRA AAA STYLES */
+.cyber-engine-root {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: #020704;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Courier New', Courier, monospace;
+  user-select: none;
+  color: #22c55e;
+}
+
+/* Full Screen Dual-Layer Matrix Canvas */
+.cyber-matrix-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+/* CRT Scanlines & Glitch Overlay */
+.cyber-crt-overlay {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.45) 50%),
+    radial-gradient(circle at center, transparent 35%, rgba(0, 20, 5, 0.85) 100%);
+  background-size: 100% 4px, 100% 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Tactical HUD Chassis */
+.cyber-hud-frame {
+  position: relative;
+  z-index: 20;
+  width: 92%;
+  max-width: 640px;
+  background: rgba(2, 22, 9, 0.92);
+  border: 2px solid #22c55e;
+  border-radius: 20px;
+  padding: 26px 24px;
+  box-shadow: 
+    0 0 50px rgba(34, 197, 94, 0.45),
+    inset 0 0 35px rgba(34, 197, 94, 0.2);
+  backdrop-filter: blur(14px);
+  animation: cyberFrameAppear 0.4s ease-out both;
+}
+
+@keyframes cyberFrameAppear {
+  0% { transform: scale(0.9) skewX(-2deg); opacity: 0; }
+  100% { transform: scale(1) skewX(0deg); opacity: 1; }
+}
+
+/* HUD Top Header */
+.cyber-hud-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(34, 197, 94, 0.35);
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.cyber-blink-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 900;
+  color: #4ade80;
+}
+
+.cyber-status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 12px #22c55e;
+  animation: cyberDotPulse 0.4s infinite alternate;
+}
+
+@keyframes cyberDotPulse {
+  0% { opacity: 0.2; transform: scale(0.8); }
+  100% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Biometric Scanner Chamber */
+.cyber-target-box {
+  position: relative;
+  height: 180px;
+  background: rgba(0, 0, 0, 0.85);
+  border: 1px solid rgba(34, 197, 94, 0.6);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.95);
+}
+
+/* Concentric Rotating Holographic Rings */
+.cyber-ring-outer {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(34, 197, 94, 0.4);
+  animation: cyberRingRotate 8s linear infinite;
+  pointer-events: none;
+}
+
+.cyber-ring-inner {
+  position: absolute;
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  border: 1.5px dotted rgba(74, 222, 128, 0.6);
+  animation: cyberRingRotateRev 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes cyberRingRotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes cyberRingRotateRev {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Corner Reticles */
+.cyber-reticle-tl { position: absolute; top: 8px; left: 8px; width: 16px; height: 16px; border-top: 2px solid #22c55e; border-left: 2px solid #22c55e; }
+.cyber-reticle-tr { position: absolute; top: 8px; right: 8px; width: 16px; height: 16px; border-top: 2px solid #22c55e; border-right: 2px solid #22c55e; }
+.cyber-reticle-bl { position: absolute; bottom: 8px; left: 8px; width: 16px; height: 16px; border-bottom: 2px solid #22c55e; border-left: 2px solid #22c55e; }
+.cyber-reticle-br { position: absolute; bottom: 8px; right: 8px; width: 16px; height: 16px; border-bottom: 2px solid #22c55e; border-right: 2px solid #22c55e; }
+
+/* Moving Laser Scanning Beam */
+.cyber-laser-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #22c55e;
+  box-shadow: 0 0 15px #22c55e, 0 0 35px #4ade80;
+  animation: cyberLaserScan 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes cyberLaserScan {
+  0% { top: 8%; opacity: 0.3; }
+  100% { top: 92%; opacity: 1; }
+}
+
+/* Scrambler Candidate Text */
+.cyber-scramble-text {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #4ade80;
+  text-shadow: 0 0 18px #22c55e;
+  z-index: 5;
+}
+
+/* Decrypted Winner Presentation */
+.cyber-decrypted-box {
+  animation: cyberGlitchBurst 0.5s cubic-bezier(0.1, 0.9, 0.2, 1) both;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  z-index: 5;
+}
+
+@keyframes cyberGlitchBurst {
+  0% { transform: scale(0.5); opacity: 0; filter: hue-rotate(180deg); }
+  50% { transform: scale(1.1); filter: hue-rotate(90deg); }
+  100% { transform: scale(1); opacity: 1; filter: none; }
+}
+
+.cyber-avatar-ring {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: 3px solid #22c55e;
+  box-shadow: 0 0 30px #22c55e;
+}
+
+/* Audio Spectrum Visualizer Bars */
+.cyber-spectrum-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  height: 22px;
+  margin-top: 14px;
+}
+
+.cyber-spectrum-bar {
+  width: 6px;
+  background: #22c55e;
+  border-radius: 2px;
+  box-shadow: 0 0 8px #22c55e;
+  animation: cyberSpectrumPulse 0.4s ease-in-out infinite alternate;
+}
+
+@keyframes cyberSpectrumPulse {
+  0% { height: 4px; opacity: 0.3; }
+  100% { height: 22px; opacity: 1; }
+}
+
+/* Telemetry Dashboard */
+.cyber-telemetry-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 11px;
+  color: rgba(74, 222, 128, 0.75);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.cyber-stamp {
+  display: inline-block;
+  background: rgba(34, 197, 94, 0.2);
+  border: 1px solid #22c55e;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #22c55e;
+}

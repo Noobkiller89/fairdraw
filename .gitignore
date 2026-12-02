@@ -1,0 +1,8 @@
+.env*
+node_modules/
+dist/
+*.log
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist

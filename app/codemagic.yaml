@@ -1,0 +1,69 @@
+workflows:
+  ios-distribution:
+    name: FairDraw iOS — App Store / TestFlight
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+
+    environment:
+      ios_signing:
+        distribution_type: app_store        # change to 'ad_hoc' for direct device install
+        bundle_identifier: com.luckypick.app
+      vars:
+        XCODE_PROJECT: "ios/App/App.xcodeproj"
+        XCODE_SCHEME: "App"
+        BUNDLE_ID: "com.luckypick.app"
+      node: 20.11.0
+
+    scripts:
+      - name: Install Node dependencies
+        script: |
+          npm ci
+
+      - name: Build web app (Vite)
+        script: |
+          npm run build
+
+      - name: Capacitor sync iOS
+        script: |
+          npx cap sync ios
+
+      - name: Set iOS version from codemagic build number
+        script: |
+          PLIST="ios/App/App/Info.plist"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 1.0.$BUILD_NUMBER" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD_NUMBER" "$PLIST"
+
+      - name: Build & archive iOS app
+        script: |
+          xcode-project use-profiles
+          xcodebuild \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Release \
+            -archivePath build/FairDraw.xcarchive \
+            clean archive \
+            CODE_SIGN_STYLE=Automatic \
+            | xcpretty
+
+      - name: Export IPA
+        script: |
+          xcode-project build-ipa \
+            --project "$XCODE_PROJECT" \
+            --scheme "$XCODE_SCHEME"
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+
+    publishing:
+      app_store_connect:
+        auth: integration                   # configura esto en Codemagic UI
+        submit_to_testflight: true
+        beta_groups:
+          - "Internal Testers"
+      email:
+        recipients:
+          - your-email@example.com
+        notify:
+          success: true
+          failure: true

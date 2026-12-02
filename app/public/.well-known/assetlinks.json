@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.luckypick.app",
+      "sha256_cert_fingerprints": [
+        "C0:39:AA:A0:E6:B4:9C:2C:4C:E3:6B:7E:59:75:A8:11:57:3E:CF:40:87:B2:D2:C3:7E:5E:2B:1A:05:CC:54:10"
+      ]
+    }
+  }
+]

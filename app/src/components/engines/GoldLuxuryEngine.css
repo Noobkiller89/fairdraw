@@ -1,0 +1,190 @@
+/* 🏆 GOLD LUXURY OBSIDIAN GALA ULTRA AAA STYLES */
+.gold-engine-root {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: radial-gradient(circle at 50% 30%, #241904 0%, #0e0902 60%, #020100 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Cinzel', 'Georgia', 'Times New Roman', serif;
+  user-select: none;
+  color: #fbbf24;
+}
+
+/* Obsidian Ambient Texture & Radiating God-Rays */
+.gold-obsidian-bg {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse at top, rgba(251, 191, 36, 0.2), transparent 70%),
+    radial-gradient(ellipse at bottom, rgba(217, 119, 6, 0.15), transparent 70%);
+  pointer-events: none;
+}
+
+.gold-god-rays {
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: conic-gradient(from 0deg, rgba(251, 191, 36, 0.1) 0deg, transparent 30deg, rgba(251, 191, 36, 0.15) 60deg, transparent 90deg, rgba(251, 191, 36, 0.1) 180deg, transparent 240deg, rgba(251, 191, 36, 0.15) 300deg, transparent 360deg);
+  border-radius: 50%;
+  filter: blur(25px);
+  animation: goldRaysSpin 20s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes goldRaysSpin {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Gold Sparkles Canvas */
+.gold-sparks-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Royal Gala Pedestal Card */
+.gold-pedestal-card {
+  position: relative;
+  z-index: 20;
+  width: 92%;
+  max-width: 620px;
+  background: linear-gradient(180deg, rgba(30, 24, 12, 0.96) 0%, rgba(12, 9, 4, 0.98) 100%);
+  border: 2px solid #fbbf24;
+  border-radius: 32px;
+  padding: 34px 28px;
+  box-shadow: 
+    0 0 60px rgba(251, 191, 36, 0.45),
+    0 30px 90px rgba(0, 0, 0, 0.95),
+    inset 0 0 45px rgba(251, 191, 36, 0.15);
+  text-align: center;
+  perspective: 1200px;
+  animation: goldPedestalAppear 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes goldPedestalAppear {
+  0% { transform: scale(0.88) translateY(20px); opacity: 0; }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+/* Floating 3D Trophy Crest */
+.gold-trophy-rig {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 16px auto;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fef08a 0%, #fbbf24 45%, #92400e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 45px rgba(251, 191, 36, 0.85);
+  animation: goldTrophyFloat 3s ease-in-out infinite alternate;
+}
+
+@keyframes goldTrophyFloat {
+  0% { transform: translateY(0) rotate(-5deg) scale(1); }
+  100% { transform: translateY(-14px) rotate(5deg) scale(1.05); }
+}
+
+/* Luxury Header Title */
+.gold-header-title {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(180deg, #ffffff 0%, #fbbf24 60%, #b45309 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 6px;
+}
+
+.gold-subtitle {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: rgba(251, 191, 36, 0.85);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+/* Stage Presentation Chamber */
+.gold-stage-window {
+  background: rgba(0, 0, 0, 0.7);
+  border: 1.5px solid rgba(251, 191, 36, 0.45);
+  border-radius: 20px;
+  padding: 26px 18px;
+  margin-bottom: 24px;
+  box-shadow: inset 0 0 35px rgba(0, 0, 0, 0.95);
+  position: relative;
+  overflow: hidden;
+}
+
+.gold-sheen-bar {
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transform: skewX(-25deg);
+  animation: goldSheenSweep 2.4s infinite;
+}
+
+@keyframes goldSheenSweep {
+  0% { left: -150%; }
+  100% { left: 150%; }
+}
+
+.gold-candidate-name {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #fef08a;
+  text-shadow: 0 0 25px rgba(251, 191, 36, 0.9);
+  font-family: system-ui, sans-serif;
+}
+
+/* Royal Wax Seal Winner Presentation */
+.gold-winner-reveal {
+  animation: goldWinnerLand 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+@keyframes goldWinnerLand {
+  0% { transform: scale(0.3) rotate(-12deg); opacity: 0; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.gold-winner-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  border: 3px solid #fbbf24;
+  box-shadow: 0 0 40px rgba(251, 191, 36, 0.95);
+}
+
+.gold-seal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(180deg, #92400e 0%, #451a03 100%);
+  border: 1.5px solid #fbbf24;
+  padding: 8px 22px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #fef08a;
+  box-shadow: 0 0 20px rgba(251, 191, 36, 0.4);
+}

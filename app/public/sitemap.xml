@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- 
+        FairDraw — Sitemap Multilingüe Final
+        Generado: 2026-06-11
+        Idiomas: es (default), en, pt, ru, ar
+        Total URLs: 10
+  -->
+  
+  <!-- HOMEPAGE — 5 versiones multilingües -->
+  <!-- Español (default) -->
+  <url>
+    <loc>https://fairdrawapp.com/</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/" />
+  </url>
+  <!-- English -->
+  <url>
+    <loc>https://fairdrawapp.com/en</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/" />
+  </url>
+  <!-- Português -->
+  <url>
+    <loc>https://fairdrawapp.com/pt</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/" />
+  </url>
+  <!-- Ruso -->
+  <url>
+    <loc>https://fairdrawapp.com/ru</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/" />
+  </url>
+  <!-- Árabe -->
+  <url>
+    <loc>https://fairdrawapp.com/ar</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/ru" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/" />
+  </url>
+
+  <!-- PÁGINAS LEGALES -->
+  <!-- Política de Privacidad -->
+  <url>
+    <loc>https://fairdrawapp.com/?page=privacy</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <!-- Términos y Condiciones -->
+  <url>
+    <loc>https://fairdrawapp.com/?page=terms</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- BLOG — Índice -->
+  <url>
+    <loc>https://fairdrawapp.com/blog</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- BLOG — Artículos (con hreflang multilingüe) -->
+  <!-- Artículo 1: Cómo usar sorteos para crecer en Instagram orgánicamente -->
+  <url>
+    <loc>https://fairdrawapp.com/blog/como-usar-sorteos-para-crecer-en-instagram-organicamente</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/blog/como-usar-sorteos-para-crecer-en-instagram-organicamente" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/en/blog/como-usar-sorteos-para-crecer-en-instagram-organicamente" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/pt/blog/como-usar-sorteos-para-crecer-en-instagram-organicamente" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/ru/blog/como-usar-sorteos-para-crecer-en-instagram-organicamente" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/ar/blog/como-usar-sorteos-para-crecer-en-instagram-organicamente" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/blog/como-usar-sorteos-para-crecer-en-instagram-organicamente" />
+  </url>
+  <!-- Artículo 2: Sorteos seguros y transparentes para Instagram y TikTok -->
+  <url>
+    <loc>https://fairdrawapp.com/blog/sorteos-seguros-y-transparentes-para-instagram-y-tiktok</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/blog/sorteos-seguros-y-transparentes-para-instagram-y-tiktok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/en/blog/sorteos-seguros-y-transparentes-para-instagram-y-tiktok" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/pt/blog/sorteos-seguros-y-transparentes-para-instagram-y-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/ru/blog/sorteos-seguros-y-transparentes-para-instagram-y-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/ar/blog/sorteos-seguros-y-transparentes-para-instagram-y-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/blog/sorteos-seguros-y-transparentes-para-instagram-y-tiktok" />
+  </url>
+
+  <!-- LANDING PAGES — Sorteos Instagram (5 idiomas) -->
+  <url>
+    <loc>https://fairdrawapp.com/sorteos-instagram</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-instagram" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/instagram-comment-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-instagram" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-instagram" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-instagram" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/instagram-comment-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/instagram-comment-picker</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-instagram" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/instagram-comment-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-instagram" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-instagram" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-instagram" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/instagram-comment-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/sorteios-instagram</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-instagram" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/instagram-comment-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-instagram" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-instagram" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-instagram" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/instagram-comment-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/rozygrysh-instagram</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-instagram" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/instagram-comment-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-instagram" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-instagram" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-instagram" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/instagram-comment-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/qura-instagram</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-instagram" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/instagram-comment-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-instagram" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-instagram" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-instagram" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/instagram-comment-picker" />
+  </url>
+
+  <!-- LANDING PAGES — Sorteos TikTok (5 idiomas) -->
+  <url>
+    <loc>https://fairdrawapp.com/sorteos-tiktok</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-tiktok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/tiktok-giveaway-picker</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-tiktok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/sorteios-tiktok</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-tiktok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/rozygrysh-tiktok</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-tiktok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+  </url>
+  <url>
+    <loc>https://fairdrawapp.com/qura-tiktok</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fairdrawapp.com/sorteos-tiktok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fairdrawapp.com/sorteios-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fairdrawapp.com/rozygrysh-tiktok" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://fairdrawapp.com/qura-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fairdrawapp.com/tiktok-giveaway-picker" />
+  </url>
+
+  <!-- FAQ -->
+  <url>
+    <loc>https://fairdrawapp.com/faq</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
+

@@ -1,0 +1,140 @@
+/* 🚀 NEON SYNTHWAVE ENGINE ULTRA AAA STYLES */
+.neon-engine-root {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: #080314;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  user-select: none;
+  color: #d946ef;
+}
+
+/* 3D Outrun Synthwave Grid Canvas */
+.neon-grid-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Pulsing Retro Sun with Horizon Stripes */
+.neon-retro-sun {
+  position: absolute;
+  top: 14%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #f43f5e 0%, #fbbf24 75%, #080314 100%);
+  box-shadow: 0 0 80px rgba(244, 63, 94, 0.8), 0 0 140px rgba(217, 70, 239, 0.5);
+  pointer-events: none;
+}
+
+/* Synthwave Billboard Card */
+.neon-billboard-card {
+  position: relative;
+  z-index: 20;
+  width: 92%;
+  max-width: 620px;
+  background: rgba(18, 6, 32, 0.92);
+  border: 3px solid #d946ef;
+  border-radius: 28px;
+  padding: 30px 24px;
+  box-shadow: 
+    0 0 50px rgba(217, 70, 239, 0.65),
+    0 0 100px rgba(6, 182, 212, 0.4),
+    inset 0 0 35px rgba(217, 70, 239, 0.25);
+  backdrop-filter: blur(18px);
+  text-align: center;
+  animation: neonCardAppear 0.45s ease-out both;
+}
+
+@keyframes neonCardAppear {
+  0% { transform: scale(0.85) translateY(30px); opacity: 0; }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+/* Flashing Neon Tubes Header */
+.neon-title-tube {
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 
+    0 0 5px #fff,
+    0 0 12px #d946ef,
+    0 0 30px #d946ef,
+    0 0 60px #d946ef;
+  animation: neonTubeFlicker 2s infinite alternate;
+}
+
+@keyframes neonTubeFlicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    text-shadow: 0 0 5px #fff, 0 0 12px #d946ef, 0 0 30px #d946ef, 0 0 60px #d946ef;
+  }
+  20%, 24%, 55% {
+    text-shadow: none;
+    opacity: 0.45;
+  }
+}
+
+/* Speedometer / Warp Ticker */
+.neon-speed-meter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 14px 0 20px 0;
+  font-size: 14px;
+  color: #06b6d4;
+  letter-spacing: 2px;
+}
+
+/* Neon Road Display Box */
+.neon-road-box {
+  background: rgba(0, 0, 0, 0.9);
+  border: 2px solid #06b6d4;
+  border-radius: 18px;
+  padding: 26px 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 35px rgba(6, 182, 212, 0.35), inset 0 0 25px rgba(0, 0, 0, 0.95);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Candidate Scramble in Neon */
+.neon-candidate-text {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #06b6d4;
+  text-shadow: 0 0 18px #06b6d4, 0 0 35px #0891b2;
+}
+
+/* Neon Winner Reveal */
+.neon-winner-reveal {
+  animation: neonWinnerDrift 0.55s cubic-bezier(0.17, 0.89, 0.32, 1.28) both;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+@keyframes neonWinnerDrift {
+  0% { transform: scale(0.4) skewX(-18deg); opacity: 0; }
+  100% { transform: scale(1) skewX(0deg); opacity: 1; }
+}
+
+.neon-avatar-glow {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  border: 3px solid #d946ef;
+  box-shadow: 0 0 35px #d946ef, 0 0 70px #06b6d4;
+}
