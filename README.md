@@ -6,9 +6,9 @@ FairDraw is a **web and mobile app that runs fair, verifiable giveaways on Insta
 
 ## Features
 - **Draw from a link:** Instagram and TikTok posts (URL validation, short-link resolution, creator lookup through oEmbed).
-- **Rules:** unique entries, mentions, keyword filters, number of winners and substitutes, plan-based comment limits.
+- **Rules:** unique entries, mentions, keyword filters, configurable number of winners, plan-based comment limits.
 - **12 animated draw engines** to present the result live or record it as a video: Casino, Vegas Vault, Cyber Matrix, Neon Synthwave, Gold Luxury, Cosmic Portal, Orbital Breach, SpaceX Drop, F1 Photo Finish, Glass Aurora, FUT Holographic, Sports Arena, plus a cinematic engine with generated sound effects (`audioFX.js`).
-- **Verifiable results:** every draw is locked, finalized and stored; a **public certificate** (SVG/PNG, route `CertificateRoute`) can be shared.
+- **Verifiable results:** every draw is locked, finalized and stored; a **public certificate** (SVG, route `CertificateRoute`) can be shared.
 - **AI mode:** winners can also be chosen with Gemini by criteria (e.g. best answer), with prompt-injection filtering.
 - **Coins and plans:** wallet of coins, regional pricing, subscriptions, and payments by card (LemonSqueezy), in-app purchases (RevenueCat) and crypto (NOWPayments).
 - **Multilingual:** large i18n layer, localized landing pages, a blog with automatic translation and server-side rendering for SEO (`renderLandingPage`, `renderBlogPost`, `renderSitemap`).
