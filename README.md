@@ -1,5 +1,5 @@
 # FairDraw — Transparent Social Media Giveaway Picker
-n**Live product: https://fairdrawapp.com**
+**Live product: https://fairdrawapp.com**
 
 FairDraw is a **web and mobile app that runs fair, verifiable giveaways on Instagram and TikTok comments**. The organizer pastes the link of a post, the system extracts the comments, applies the rules (one entry per person, minimum mentions, keywords, exclusions), animates the draw and issues a **public certificate** of the result. It was developed under the name *LuckyPick* and later renamed FairDraw for brand reasons; this repository is the FairDraw code base.
 
