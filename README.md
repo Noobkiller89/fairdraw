@@ -51,4 +51,4 @@ npm run dev
 ```
 Functions: `cd functions && npm install && firebase emulators:start --only functions,firestore`.
 
-Author: **Erick Ricaurte** — Quito, Ecuador
+A venture of **Marshall Angle LLC**. Author: **Erick Ricaurte** — Quito, Ecuador
